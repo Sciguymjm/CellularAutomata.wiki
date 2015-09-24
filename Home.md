@@ -5,6 +5,7 @@ Welcome to the CellularAutomata wiki!
 * [GoL Sequencer](https://github.com/gmuller/golsequencer)
 * [cellular music](https://github.com/esse/Cellular-Music) - (GPL)
 * [CA-music](https://github.com/llovett/CAMusic) - GoL-style
+* [soundHelix](http://www.soundhelix.com/) - doesn't mention CA
 
 #### Processing
 * [a musical life](https://github.com/hoekit/a-musical-life)
