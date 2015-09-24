@@ -14,6 +14,7 @@ Welcome to the CellularAutomata wiki!
 * [cell tone](https://github.com/andreasjansson/Celltone) - "programming language for generative music composition using CA"
 * [Musical GoL](https://github.com/benosteen/conways-game-of-life) - also plays with notespace & time "folding"
 * [sound of life](https://github.com/wowhack/sound-of-life)
+* [atrk](https://github.com/iamgreaser/it2everything/blob/master/atrk-bu.py) - doesn't use CA (I think), but has potentially re-usable ideas. From [this ludum dare post](http://ludumdare.com/compo/2011/12/13/if-you-find-it-hard-to-make-music-read-this/).
 
 ### javascript
 * [game of music](https://github.com/odedw/game-of-music) - [web demo](http://gameofmusic.odedwelgreen.com/)
