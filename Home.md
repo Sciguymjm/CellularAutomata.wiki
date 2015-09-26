@@ -15,6 +15,8 @@ Welcome to the CellularAutomata wiki!
 * [Musical GoL](https://github.com/benosteen/conways-game-of-life) - also plays with notespace & time "folding"
 * [sound of life](https://github.com/wowhack/sound-of-life)
 * [atrk](https://github.com/iamgreaser/it2everything/blob/master/atrk-bu.py) - doesn't use CA (I think), but has potentially re-usable ideas. From [this ludum dare post](http://ludumdare.com/compo/2011/12/13/if-you-find-it-hard-to-make-music-read-this/).
+* [MMA](http://www.mellowood.ca/mma/) - generates musical accompaniment given chord-structure, also has [gui (linuxband)](http://linuxband.org/)
+* [Pymprovisator](http://sourceforge.net/projects/pymprovisator/?source=typ_redirect) - Dev Suspended. author now uses MMA
 
 ### javascript
 * [game of music](https://github.com/odedw/game-of-music) - [web demo](http://gameofmusic.odedwelgreen.com/)
@@ -23,3 +25,7 @@ Welcome to the CellularAutomata wiki!
 
 ### C++
 * [musica](https://github.com/rainshapes/musica)
+
+## Other Potentially Useful Tools:
+* [SoundScrape](https://github.com/Miserlou/SoundScrape) - SoundCloud and Bandcamp downloader in Python - potentially useful as a first step in analyzing a particular music style
+* [PyChoReLib](http://chordrecognizer.sourceforge.net/) - identifies chords from notes & has other music-theory helper functions
