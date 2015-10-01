@@ -1,6 +1,12 @@
 Welcome to the CellularAutomata wiki!
 
-## list of similar works
+# list of similar works
+
+## articles / code-less demos
+
+* [wolfram tones](http://tones.wolfram.com/) - also see [the faq](http://tones.wolfram.com/about/faqs/howitworks.html), [composition tips](http://tones.wolfram.com/about/faqs/tips.html), and detailed [description of the control parameters](http://tones.wolfram.com/about/controls.html#rule) 
+
+## repositories
 ### Java
 * [GoL Sequencer](https://github.com/gmuller/golsequencer)
 * [cellular music](https://github.com/esse/Cellular-Music) - (GPL)
@@ -25,6 +31,9 @@ Welcome to the CellularAutomata wiki!
 
 ### C++
 * [musica](https://github.com/rainshapes/musica)
+
+### basic
+* [CApieces](http://ca-pieces.sourceforge.net/index.html)
 
 ## Other Potentially Useful Tools:
 * [SoundScrape](https://github.com/Miserlou/SoundScrape) - SoundCloud and Bandcamp downloader in Python - potentially useful as a first step in analyzing a particular music style
